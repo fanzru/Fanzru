@@ -1,15 +1,3 @@
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/fanzru">
-    <img src="img/ubuntu.png" alt="Logo" width="90" height="90">
-  </a>
-</p>
-
----
-
 ## Me
 
 Hi, I’m Zru. I’m a coder passionate about technology, engineering, and AI.
