@@ -4,7 +4,7 @@ Hi, I’m Zru. I’m a coder passionate about technology, engineering, and AI.
 
 ## Connect With Me
 
-Website: **https://fanzru.dev** | Email: **hi@fanzru.dev** | LinkedIn: **linkedin.com/in/fanzru**
+Website: **https://fanzru.dev** | Email: **hi@fanzru.dev** | LinkedIn: **https:///linkedin.com/in/fanzru**
 
 ---
 
