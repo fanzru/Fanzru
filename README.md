@@ -6,46 +6,17 @@
   <a href="https://github.com/fanzru">
     <img src="img/ubuntu.png" alt="Logo" width="90" height="90">
   </a>
-
-  <h2 align="center">Affan — Full Stack, Backend, & AI Engineer</h2>
-  <p align="center">
-    Building systems, scaling products, and shipping things that matter.
-  </p>
 </p>
 
 ---
 
-## 🧑‍💻 Who Am I?
+## Me
 
-Hi, I’m **Affan**, a **Full Stack & AI Engineer** with **4.5+ years** of experience building  
-production-grade platforms, high-scale backend systems, and business-driven products.  
-I’ve worked across **Backend • Frontend • Mobile • AI • Product Engineering**, from startups to enterprise-level systems.
+Hi, I’m Zru. I’m a coder passionate about technology, engineering, and AI.
 
-I specialize in:
-- ⚙️ **Backend Architecture** (microservices, distributed systems)
-- 🔍 **AI & LLM Ecosystem** (RAG, embeddings, agents, Azure/OpenAI)
-- 🏗️ **Product engineering & building 0→1 systems**
-- 🧵 **Blockchain + Web3 integrations**  
-- 🚀 **Full Stack Engineering (Next.js, Tailwind, Shadcn)**  
-- 📈 **Leading teams, system design, architecture, and scaling**
+## Connect With Me
 
-I build things end-to-end — from idea → architecture → development → production.
-
----
-
-## 💼 Current Crafting Home
-
-### **🧩 Lead Fullstack Engineer @ Astabyte**
-- Building SaaS, enterprise platforms, and custom systems for Telkom, Puri Group, Web3 companies  
-- Managing full squads: product, designer, backend, frontend, mobile  
-- Portfolio: kangtechsolution.com, naremax.com, kerjago.id, etc.
----
-
-## 🌐 Connect With Me
-
-- 🌎 Website: **https://fanzru.dev**
-- 📧 Email: **hi@fanzru.dev**
-- 💼 LinkedIn: **linkedin.com/in/fanzru**
+Website: **https://fanzru.dev** | Email: **hi@fanzru.dev** | LinkedIn: **linkedin.com/in/fanzru**
 
 ---
 
