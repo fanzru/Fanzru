@@ -14,7 +14,7 @@
 
 I am a backend, web3, and UI/UX engineer in finance. I use Go, Rust, and React. I ship dapps, smart contracts, and AI agents on-chain. I write to make complex topics simple.
 
-- **Now:** Senior SDE, Fullstack at Yellow.ai.
+- **Now:** SDE, Fullstack at Yellow.ai.
 - **Before:** Onlinepajak, Tiket.com, PokPok Protocol, Metrodata, Kerjago.id.
 - **My rule:** Fall seven times, stand up eight.
 
